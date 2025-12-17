@@ -1,20 +1,20 @@
 ## About Me
 
-Hola! I am Roberto, a tech enthusiast who loves software, finding bugs/vulnerabilities, and continuous learning.
+Hola! I am Roberto, a full stack developer and security enthusiast with over four years of professional experience. I enjoy building reliable software, finding bugs and vulnerabilities, and continuously improving how systems are designed, built, and secured.
 
 ### Full-Time Software Developer
 
-As a software developer, I enjoy discovering new technologies and methodologies while crafting elegant solutions for real-world problems. Writing clean code is one of my passions and an opportunity to explore and innovate.
+I’m responsible for maintaining the largest application at my company, used by thousands of people across Ontario, with a focus on long-term security, scalability, and reliability.
 
-### Part-Time Bug Bounty Hunter
+I care deeply about clean architecture, clear design decisions, and long-term maintainability. I enjoy enforcing good development standards across projects and helping ensure the codebase stays understandable and resilient as it grows.
 
-When I'm not coding, I spend my free time on cybersecurity as a part-time bug bounty hunter. I am deeply curious about how systems work and enjoy discovering security vulnerabilities. 
-Collaborating with organizations to enhance their digital defenses is a rewarding experience that motivates me to continue.
+### Security-Focused Problem Solver
 
-> I am on a mission to inspire and encourage people to believe in the power of learning. I strongly believe that
-> through continuous learning, we can make progress and achieve our goals. I am passionate about pushing
-> boundaries, asking questions, and facing challenges head-on. Whether you share my enthusiasm for lifelong
-> learning or simply want to connect and learn together, please feel free to reach out.
+Alongside development, I have side interest in application security and vulnerability research. I approach software with a security-first mindset, always thinking about how systems might fail, be misused, or be attacked...and how to prevent that.
+
+I enjoy digging into how things work under the hood, questioning assumptions, and collaborating with others to improve the security posture of applications and systems.
+
+> I believe strongly in continuous learning and thoughtful problem-solving. Progress comes from curiosity, asking good questions, and being willing to challenge what we think we know. If you share an interest in software, security, or learning in general, I’m always happy to connect.
 
 Check out my blog at [robertovallado.dev](https://www.robertovallado.dev/). or find me on [LinkedIn](https://www.linkedin.com/in/roberto-vallado).
 
