@@ -16,7 +16,7 @@ I enjoy digging into how things work under the hood, questioning assumptions, an
 
 > I believe strongly in continuous learning and thoughtful problem-solving. Progress comes from curiosity, asking good questions, and being willing to challenge what we think we know. If you share an interest in software, security, or learning in general, I’m always happy to connect.
 
-Check out my blog at [robertovallado.dev](https://www.robertovallado.dev/). or find me on [LinkedIn](https://www.linkedin.com/in/roberto-vallado).
+Check out my research journal at [robertovallado.dev](https://www.robertovallado.dev/) or find me on [LinkedIn](https://www.linkedin.com/in/roberto-vallado)
 
 <!--
 **RobertoVallado/RobertoVallado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
