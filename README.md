@@ -12,11 +12,9 @@ I care deeply about clean architecture, clear design decisions, and long-term ma
 
 Alongside development, I have side interest in application security and vulnerability research. I approach software with a security-first mindset, always thinking about how systems might fail, be misused, or be attacked...and how to prevent that.
 
-I enjoy digging into how things work under the hood, questioning assumptions, and collaborating with others to improve the security posture of applications and systems.
-
 > I believe strongly in continuous learning and thoughtful problem-solving. Progress comes from curiosity, asking good questions, and being willing to challenge what we think we know. If you share an interest in software, security, or learning in general, I’m always happy to connect.
 
-Check out my research journal at [robertovallado.dev](https://www.robertovallado.dev/) or find me on [LinkedIn](https://www.linkedin.com/in/roberto-vallado)
+Check out my research journal at [archive.robertovallado.dev](https://archive.robertovallado.dev/) or find me on [LinkedIn](https://www.linkedin.com/in/roberto-vallado)
 
 <!--
 **RobertoVallado/RobertoVallado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
