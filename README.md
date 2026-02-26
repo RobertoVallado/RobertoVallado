@@ -4,8 +4,6 @@ Hola! I am Roberto, a full stack developer and security enthusiast with over fou
 
 ### Full-Time Software Developer
 
-I’m responsible for maintaining the largest application at my company, used by thousands of people across Ontario, with a focus on long-term security, scalability, and reliability.
-
 I care deeply about clean architecture, clear design decisions, and long-term maintainability. I enjoy enforcing good development standards across projects and helping ensure the codebase stays understandable and resilient as it grows.
 
 ### Security-Focused Problem Solver
@@ -19,3 +17,4 @@ Check out my research journal at [archive.robertovallado.dev](https://archive.ro
 <!--
 **RobertoVallado/RobertoVallado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
+![](https://komarev.com/ghpvc/?username=RobertoVallado&abbreviated=true)
