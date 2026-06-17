@@ -1,16 +1,16 @@
 ## About Me
 
-Hola! I am Roberto, a full stack developer and security enthusiast with over four years of professional experience. I enjoy building reliable software, finding bugs and vulnerabilities, and continuously improving how systems are designed, built, and secured.
+Hola! I am Roberto, a full stack developer with five years of professional experience and a deep focus on application security. I build production software and actively research vulnerabilities. The goal is straightforward: write code that is harder to break and catch what others miss before it ships.
 
-### Full-Time Software Developer
+### Building Production Software
 
-I care deeply about clean architecture, clear design decisions, and long-term maintainability. I enjoy enforcing good development standards across projects and helping ensure the codebase stays understandable and resilient as it grows.
+I care about clean architecture, long-term maintainability, and code that does not become a liability six months later. I have worked in small teams with no dedicated QA or DevOps function, which meant covering those gaps hands-on: testing, CI/CD, deployment, and infrastructure. One thing I built proactively was an SBOM pipeline to audit internal libraries and flag vulnerable dependencies before they reached production. Nobody asked for it. It was just the obvious thing to do once you start thinking about attack surface.
 
-### Security-Focused Problem Solver
+### Security Research and Vulnerability Hunting
 
-Alongside development, I have side interest in application security and vulnerability research. I approach software with a security-first mindset, always thinking about how systems might fail, be misused, or be attacked...and how to prevent that.
+I hunt vulnerabilities on Bugcrowd and approach it the same way I approach development: methodically, with reproducible steps and clear documentation. My academic background is in secure application development and I am currently working toward my Network+ to sharpen my understanding of the network layer. Better networking fundamentals make me a stronger developer, a more useful QA reviewer, and more effective in a production incident.
 
-> I believe strongly in continuous learning and thoughtful problem-solving. Progress comes from curiosity, asking good questions, and being willing to challenge what we think we know. If you share an interest in software, security, or learning in general, I’m always happy to connect.
+> If you are building something that handles real users, real data, or real money and you want someone who thinks about what can go wrong before it does, I am happy to connect.
 
 ## Tech I work with
 
