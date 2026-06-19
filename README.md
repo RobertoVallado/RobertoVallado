@@ -4,7 +4,7 @@ Hola! I am Roberto, a full stack developer with five years of professional exper
 
 ### Building Production Software
 
-I care about clean architecture, long-term maintainability, and code that does not become a liability six months later. I have worked in small teams with no dedicated QA or DevOps function, which meant covering those gaps hands-on: testing, CI/CD, deployment, and infrastructure. One thing I built proactively was an SBOM pipeline to audit internal libraries and flag vulnerable dependencies before they reached production. Nobody asked for it. It was just the obvious thing to do once you start thinking about attack surface.
+I care about clean architecture, long-term maintainability, and code that does not become a liability six months later. I have worked in small teams with no dedicated QA or DevOps function, which meant covering those gaps hands-on: testing, CI/CD, deployment, and infrastructure. One thing I built proactively was an SBOM pipeline to audit internal libraries and flag vulnerable dependencies before they reached production. Nobody asked for it. It was just the obvious thing to do once you start thinking about attack surface. I have also set up application middleware and attribute-level audit tables to keep a traceable record of sensitive operations, the kind of accountability layer that matters the moment you need to answer who changed what and when.
 
 ### Security Research and Vulnerability Hunting
 
