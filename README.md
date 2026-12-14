@@ -1,36 +1,38 @@
-## About Me
+## Roberto Vallado
 
-Hola! I am Roberto, a full stack developer with five years of professional experience and a deep focus on application security. I build production software and actively research vulnerabilities. The goal is straightforward: write code that is harder to break and catch what others miss before it ships.
+Full-stack .NET engineer with six years of production experience in C#, ASP.NET Core and SQL Server, from application code through delivery: Azure DevOps pipelines, IIS releases, Keycloak, RabbitMQ and monitoring.
 
-### Building Production Software
+- **Now:** .NET 9 microservice platform of 40+ repositories, deployed through Azure DevOps to IIS across DEV, TEST, INTG and PROD.
+- **Before (2021–2026):** software developer at SSM Innovation Centre, promoted twice; owned CI/CD, test strategy and releases, and mentored four developers.
+- **Alongside:** security researcher on Bugcrowd since 2023; a Linux and Docker homelab where I self-host services and test network setups.
 
-I care about clean architecture, long-term maintainability, and code that does not become a liability six months later. I have worked in small teams with no dedicated QA or DevOps function, which meant covering those gaps hands-on: testing, CI/CD, deployment, and infrastructure. One thing I built proactively was an SBOM pipeline to audit internal libraries and flag vulnerable dependencies before they reached production. Nobody asked for it. It was just the obvious thing to do once you start thinking about attack surface. I have also set up application middleware and attribute-level audit tables to keep a traceable record of sensitive operations, the kind of accountability layer that matters the moment you need to answer who changed what and when.
+### Focus areas
 
-### Security Research and Vulnerability Hunting
+- **Delivery:** Azure DevOps YAML pipelines and releases, variable groups, artifacts feeds, versioning standardized across 27 repositories.
+- **Platform:** IIS deployments, Keycloak (OIDC) client and role setup, RabbitMQ messaging with retries and dead letters, health checks and Sentry monitoring.
+- **Security:** secrets management (40-repository audit, designed the Azure Key Vault rollout per app and environment), dependency scanning and SBOMs, least-privilege service accounts.
 
-I hunt vulnerabilities on Bugcrowd and approach it the same way I approach development: methodically, with reproducible steps and clear documentation. My academic background is in secure application development and I am currently working toward my Network+ to sharpen my understanding of the network layer. Better networking fundamentals make me a stronger developer, a more useful QA reviewer, and more effective in a production incident.
+### Selected results
 
-> If you are building something that handles real users, real data, or real money and you want someone who thinks about what can go wrong before it does, I am happy to connect.
+- Led a major UI framework upgrade across 12 apps in two weeks; cut the shared component package from 9.4 MB to 2.1 MB.
+- Rewrote a slow query from its execution plans: 99% fewer table reads, page 2× faster.
+- Designed a weekly vulnerability scan across all repositories at near-zero cost; remediated a critical transitive CVE.
+- Built an SBOM pipeline and audit trails recording security-relevant actions across services.
 
-## Tech I work with
+### Tech
 
-**Languages:** ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=csharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+**Languages:** ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=csharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?logo=gnubash&logoColor=white)
 
-**Backend:** ![.NET](https://img.shields.io/badge/-.NET-512BD4?logo=dotnet&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) ![REST APIs](https://img.shields.io/badge/-REST%20APIs-FF6C37?logo=postman&logoColor=white)
+**Backend & Frontend:** ![.NET](https://img.shields.io/badge/-.NET-512BD4?logo=dotnet&logoColor=white) ![Blazor](https://img.shields.io/badge/-Blazor-512BD4?logo=blazor&logoColor=white) ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
 
-**Frontend:** ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=nextdotjs&logoColor=white)
+**Data:** ![MSSQL](https://img.shields.io/badge/-SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
-**Databases:** ![MSSQL](https://img.shields.io/badge/-MSSQL-CC2927?logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4479A1?logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
+**Infrastructure:** ![IIS](https://img.shields.io/badge/-IIS-5E5E5E?logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/-Nginx-009639?logo=nginx&logoColor=white) ![Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoftazure&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-0078D7?logo=azuredevops&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
 
-**Security:** ![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?logo=burpsuite&logoColor=white) ![OWASP](https://img.shields.io/badge/-OWASP-000000?logo=owasp&logoColor=white)
+**Security & Observability:** ![Keycloak](https://img.shields.io/badge/-Keycloak-4D4D4D?logo=keycloak&logoColor=white) ![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?logo=burpsuite&logoColor=white) ![OWASP](https://img.shields.io/badge/-OWASP-000000?logo=owasp&logoColor=white) ![Sentry](https://img.shields.io/badge/-Sentry-362D59?logo=sentry&logoColor=white)
 
-**DevOps & Infra:** ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black) ![Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoftazure&logoColor=white) ![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?logo=terraform&logoColor=white)
+DEC Techniques de l'informatique, Gestion de réseaux (in progress) · AEC Secure Application Development, Cégep Limoilou
 
-**AI & Automation:** ![Anthropic](https://img.shields.io/badge/-Anthropic-D4A27A?logo=anthropic&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+[CV](https://cv.robertovallado.dev/) · [LinkedIn](https://www.linkedin.com/in/roberto-vallado) · [Research notes](https://archive.robertovallado.dev/)
 
-Check out my research journal at [archive.robertovallado.dev](https://archive.robertovallado.dev/), my resume [cv.robertovallado.dev](https://cv.robertovallado.dev/) or find me on [LinkedIn](https://www.linkedin.com/in/roberto-vallado)
-
-<!--
-**RobertoVallado/RobertoVallado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
 ![](https://komarev.com/ghpvc/?username=RobertoVallado&abbreviated=true)
