@@ -34,5 +34,3 @@ Full-stack .NET engineer with six years of production experience in C#, ASP.NET 
 DEC Techniques de l'informatique, Gestion de réseaux (in progress) · AEC Secure Application Development, Cégep Limoilou
 
 [Website](https://robertovallado.dev/) · [CV](https://cv.robertovallado.dev/) · [LinkedIn](https://www.linkedin.com/in/roberto-vallado) · [Research notes](https://archive.robertovallado.dev/)
-
-![Profile views](https://komarev.com/ghpvc/?username=RobertoVallado&abbreviated=true)
