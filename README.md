@@ -14,9 +14,9 @@ Full-stack .NET engineer with six years of production experience in C#, ASP.NET 
 
 ### Selected results
 
-- Led a major UI framework upgrade across 12 apps in two weeks; cut the shared component package from 9.4 MB to 2.1 MB.
+- Led migration work for a major UI framework upgrade across 12 apps; cut the shared component package from 9.4 MB to 2.1 MB.
 - Rewrote a slow query from its execution plans: 99% fewer table reads, page 2× faster.
-- Overhauled a project's xUnit test suite at SSM Innovation Centre, cutting test pipeline run time by 80%.
+- Cut xUnit integration test time by 20% at SSM Innovation Centre.
 - Designed a weekly vulnerability scan across all repositories at near-zero cost; remediated a critical transitive CVE.
 - Built an SBOM pipeline and audit trails recording security-relevant actions across services.
 
